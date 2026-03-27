@@ -1,10 +1,3 @@
-**Instituto Federal de Educação, Ciência e Tecnologia do Ceará (IFCE) - Campus Cedro**
-**Disciplina:** Gerência de Redes
-**Professor:** Renato William
-**Aluno:** Lauro
-
-**1ª Lista de Exercícios: Comandos Linux - Redes de Computadores (Parte Prática)**
-
 **1. Cadastro de Usuários**
 ```bash
 sudo useradd -m alice
